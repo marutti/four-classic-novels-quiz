@@ -25,5 +25,8 @@ Desktop.ini
 *.log
 npm-debug.log*
 
-# Environment variables
-.env
+# Old archived documents (moved from root)
+old/
+
+# Raw question bank archives (not in use)
+test/*.zip
